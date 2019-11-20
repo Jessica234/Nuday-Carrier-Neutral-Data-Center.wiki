@@ -15,4 +15,4 @@ At Nuday Networks Inc., we are committed to ensuring that we provide you with th
 #Torontodatacentre #FullRackColocation #Customcolocation #datacenter #datacentre #colo #Toronto #fullrack #Colocation #colocationservice #Canada #Relocation
 
 Source: [Nuday Networks](https://nuday.com/carrier-neutral-data-center/)
-Related Post: [Carrier Neutral Data Center](https://github.com/Jessica234/The-Best-Colocation-Data-Center-Packages-in-Toronto/wiki/The-Best-Colocation-Data-Center-Packages-in-Toronto)
+Related Post: [Carrier Neutral Data Center](https://github.com/Jessica234/Variety-of-network-providers-in-Canada/wiki/Variety-of-network-providers-in-Canada)
